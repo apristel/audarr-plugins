@@ -2,7 +2,7 @@
 
 Small, independently versioned feature plugins for [Audarr](https://github.com/apristel/audarr). Requires **Audarr 0.9.21 or newer**.
 
-These packages and the 0.9.21 host changes are currently in private testing. No public plugin release has been published yet.
+These optional packages are available for Audarr 0.9.21 and later.
 
 Open **Plugins → Browse plugins** in Audarr to install, enable, disable, update or uninstall these packages. **Check plugin updates** refreshes the official catalogue without updating Audarr. Packages are downloaded from their own releases and checked against the catalogue’s SHA-256. Audarr’s normal configuration backup includes installed plugins and cached lyrics.
 
